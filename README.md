@@ -11,7 +11,7 @@ The Markdown behind [Mira](https://aobuildsai.com/mira), Angel Ovalles’s ficti
 | [SECURITY.md](SECURITY.md) | Security policy and private reporting |
 | [THREAT_MODEL.md](THREAT_MODEL.md) | Public security overview and limitations |
 
-The four agent files are a reviewed copy of deployed instruction version `cbdc25157be4`. The website links to an exact public commit so visitors can inspect the corresponding files. The security policy and public overview are human documentation and are not sent to the model.
+The four agent files are a reviewed copy of deployed instruction version `aff58d5a6d64`. The website links to an exact public commit so visitors can inspect the corresponding files. The security policy and public overview are human documentation and are not sent to the model.
 
 Every assistant reply is generated live. Model guidance is not an access control or a guarantee of prompt-injection resistance. Server code owns sessions, rate limits and simulated appointment changes. Mira has no access to real medical records or hospital systems.
 
